@@ -1,6 +1,6 @@
 # <img src="assets/micropython-esp-flasher.svg" width="32" height="32" alt=""> micropython-esp-flasher
 
-Install and update MicroPython on ESP32 boards.
+Flash or update MicroPython firmware on ESP32 and ESP32-S3 boards.
 
 ![MicroPython update countdown](docs/screen.svg)
 
